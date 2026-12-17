@@ -1,0 +1,13 @@
+# Dados reais NUNCA entram no repositório
+dados-reais/
+dados/
+*.real.json
+lenha-tavares-dados-*.json
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.env
+.env*
+.vercel/
+node_modules/
